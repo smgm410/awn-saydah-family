@@ -578,7 +578,7 @@ def main_():
         _ids = []
         for _d in _p['docs'] + [i for _h, _l in _p.get('dgroups', []) for i in _l]:
             _ids += _section_items(_d) if isinstance(_d, str) else [_d]
-        _cs = set(_p.get('dcards', [])) | set(_p.get('dcards_own', []))
+        _cs = set(_p.get('dcards', [])) | set(_p.get('dcards_own', [])) | set(people_data.FILTER_EXTRA.get(_p['slug'], []))
         for _m in re.finditer(r'<article class="rec"[^>]*id="([^"]+)"[^>]*>(.*?)</article>', _dh, re.S):
             if any(int(n) in _ids for n in re.findall(r'id="item-(\d+)"', _m.group(2))): _cs.add(_m.group(1))
         for _c in _cs: _who.setdefault(_c, []).append(_p['slug'])

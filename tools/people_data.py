@@ -249,3 +249,6 @@ dict(slug='nustas-kirkish',name='Nustas Kirkish',dates='alive in 1949',cards=['N
   ('Alive','When Antoon died in 1949 and Michael in 1953','C'),('Brothers and sisters','{antoon}, {khaleel}, {michael-saydah}, {murad}, {sada-kirkish}','C')],
  docs=[105, 106], dcards_own=['ishpeming-marriage-1906', 'michigan-marriage-index-1906', 'richard-karkish-birth-1909', 'census-1910-ishpeming', 'richard-kirkish-death-1926', 'daniel-kirkish-draft-card', 'michael-kirkish-draft-card-1942', 'nustas-social-security-index', 'census-1950-sunnyvale', 'nusta-find-a-grave', 'gate-of-heaven-kirkish-list', 'as-sameer-michael-1953', 'khaleel-death-notice-eagle-1948', 'as-sameer-1949-11-18']),
 ]
+
+# Family photographs on the Documents page (23 Nov 2026): cards that show or name these people, for the "By person" filter only.
+FILTER_EXTRA = {'anthony': ['family-photo-15-007a', 'family-photo-15-007d', 'family-photo-15-007e', 'family-photo-15-007h', 'family-photo-15-007n', 'family-photo-15-007q', 'family-photo-15-007r'], 'helen': ['family-photo-15-007a', 'family-photo-15-007l', 'family-photo-15-007m', 'family-photo-15-007r'], 'wassela': ['family-photo-15-007g'], 'mathilde': ['family-photo-15-007h'], 'evelyn': ['family-photo-15-007l', 'family-photo-15-007m'], 'virginia': ['family-photo-15-007l', 'family-photo-15-007m'], 'khaleel': ['family-photo-15-007p']}
