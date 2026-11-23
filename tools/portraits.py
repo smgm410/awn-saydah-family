@@ -57,3 +57,11 @@ FULL.update({
  'portrait_Anthony-Awn-studio_undated_family-photo-15-007n.jpg': 'full_15-007n.jpg',
  'portrait_Matilda-Gorayeb-with-baby_undated_family-photo-15-007h.jpg': 'full_15-007h.jpg',
 })
+
+# Sisters' prints on Evelyn's and Virginia's pages (23 Nov 2026, Sarah yes).
+add('portrait_Saydah-sisters-as-girls_undated_family-photo-15-007l.jpg', 'evelyn virginia', 'Helen, Evelyn and Virginia as girls, left to right: an undated studio print from Jackie’s collection.', 'The family says it shows them; not a record.')
+add('portrait_Saydah-sisters-later_undated_family-photo-15-007m.jpg', 'evelyn virginia', 'Virginia, Evelyn and Helen later in life, left to right: an undated colour print, framed, from Jackie’s collection.', 'The family says it shows them; not a record.')
+FULL.update({
+ 'portrait_Saydah-sisters-as-girls_undated_family-photo-15-007l.jpg': 'full_15-007l.jpg',
+ 'portrait_Saydah-sisters-later_undated_family-photo-15-007m.jpg': 'full_15-007m.jpg',
+})
