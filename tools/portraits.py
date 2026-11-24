@@ -49,11 +49,13 @@ FULL = {
 
 # Family photographs from Jackie's collection placed on people pages (23 Nov 2026, Sarah approved). Whole prints; the viewer opens the same print at full size.
 add('portrait_Helen-and-Anthony-Awn-dancing_undated_family-photo-15-007r.jpg', 'helen anthony', 'Helen and Anthony dancing at Jackie’s wedding: an undated print kept by Jackie, Helen’s daughter.', 'The family says it shows them; not a record.')
+add('portrait_Anthony-and-Helen-Awn-before-children_undated_family-photo-15-008.jpg', 'helen anthony', 'Anthony and Helen, undated: a print kept by Jackie, Helen’s daughter. The family says it shows them before they had children.', 'The family says it shows them; not a record.')
 add('portrait_Anthony-Awn-studio_undated_family-photo-15-007n.jpg', 'anthony', 'Anthony: an undated studio portrait from Jackie’s collection.', 'The family says it shows him; not a record.')
 add('portrait_Matilda-Gorayeb-with-baby_undated_family-photo-15-007h.jpg', 'mathilde', 'Matilda holding Jackie’s first son as a baby, with Anthony behind: undated, from Jackie’s collection.', 'The family says it shows them; not a record.')
 add('portrait_Syrian-Ladies-Aid-Society-group_undated_family-photo-15-007p.jpg', 'khaleel', 'The Syrian Ladies Aid Society: an undated group portrait, from a copy pinned on a board at Jackie’s. The family says the woman in the middle is Kate, Khaleel’s wife.', 'The family says so; not a record.')
 FULL.update({
  'portrait_Helen-and-Anthony-Awn-dancing_undated_family-photo-15-007r.jpg': 'full_15-007r.jpg',
+ 'portrait_Anthony-and-Helen-Awn-before-children_undated_family-photo-15-008.jpg': 'full_15-008.jpg',
  'portrait_Anthony-Awn-studio_undated_family-photo-15-007n.jpg': 'full_15-007n.jpg',
  'portrait_Matilda-Gorayeb-with-baby_undated_family-photo-15-007h.jpg': 'full_15-007h.jpg',
 })
