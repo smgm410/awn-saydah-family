@@ -116,7 +116,7 @@ dict(slug='helen',name='Helen Saydah',dates='1917 – 2000',cards=['Helen Saydah
  rows=[('Born','9 January 1917, Brooklyn','C'),('Married','{anthony}, probably Sunday 29 December 1940 (a Caravan anniversary note points to 28 December)','P'),
   ('Second marriage','Gilbert Zaloom, 1976','P'),('Died','26 January 2000','C'),('Buried','Green-Wood Cemetery, probably in her parents’ lot (a Find a Grave listing; the cemetery’s own record is not seen)','P'),
   ('Children','Five','C'),('Parents','{antoon} and {wassela}','C'),('Sisters','{evelyn}, {virginia} and the baby {lily}','C')],
- docs=['helen',27,131,146,147]),
+ docs=['helen',27,131,146,147], dcards_own=['helen-bay-ridge-diploma-1935', 'helen-drake-certificate-1938']),
 dict(slug='antoon',name='Antoon (Anton) Saydah',dates='1880 or 1881 – 1949',cards=['Antoon (Anton) Saydah'],story=(S2,'anton-arrives-1898'),line='s',
  brief='Born in Forzul, he probably reached New York in 1898 as a teenager, became an importer, and was a Mason. He was Helen’s father.',
  spellings='Anton, Antoun, Antoon; Saydah, Saidah, Sayda, Saida; Antoun Smyda on one 1898 passenger list (not proven to be him)',
