@@ -62,7 +62,11 @@ FULL.update({
 
 # Sisters' prints on Evelyn's and Virginia's pages (23 Nov 2026, Sarah yes).
 add('portrait_Saydah-sisters-as-girls_undated_family-photo-15-007l.jpg', 'evelyn virginia', 'Helen, Evelyn and Virginia as girls, left to right: an undated studio print from Jackie’s collection.', 'The family says it shows them; not a record.')
-add('portrait_Saydah-sisters-later_undated_family-photo-15-007m.jpg', 'evelyn virginia', 'Virginia, Evelyn and Helen later in life, left to right: an undated colour print, framed, from Jackie’s collection.', 'The family says it shows them; not a record.')
+add('portrait_Saydah-sisters-later_undated_family-photo-15-007m.jpg', 'evelyn virginia', 'Virginia, Evelyn and Helen later in life, left to right: an undated color print, framed, from Jackie’s collection.', 'The family says it shows them; not a record.')
+add('portrait_Anthony-and-Helen-Awn_undated_family-photo-15-010.jpg', 'helen anthony', 'Anthony and Helen, undated: a print their daughter Marie found. The family says it shows them.', 'The family says it shows them; not a record.')
+FULL.update({
+ 'portrait_Anthony-and-Helen-Awn_undated_family-photo-15-010.jpg': 'full_15-010.jpg',
+})
 FULL.update({
  'portrait_Saydah-sisters-as-girls_undated_family-photo-15-007l.jpg': 'full_15-007l.jpg',
  'portrait_Saydah-sisters-later_undated_family-photo-15-007m.jpg': 'full_15-007m.jpg',
