@@ -10,7 +10,7 @@ import re, json, html, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 SRC = open('src/site.html', encoding='utf8').read()
-UPDATED = '18 November 2026'
+UPDATED = '28 November 2026'
 
 def esc(s): return html.escape(s, quote=True)
 def plain(s):
@@ -296,7 +296,9 @@ def build_home():
            '<li>Every part of the story now has the same layout: a strip of the records, a short line on what we found, the story itself, what is still open, and questions for the family.</li>'
            '<li>The Documents page now lists %s records, each with its citation and a plain-words note on what it is.</li>'
            '<li>Family photographs and portrait crops from the records now sit beside the people they show, and the labels use plain words (“the family says”, “probably”) instead of colored tags.</li>'
-           '<li>Sources in each story now link straight to their entry on the Documents page.</li></ul></div>' % (UPDATED, NDOCS))
+           '<li>Sources in each story now link straight to their entry on the Documents page.</li>'
+           '<li>Elias’s memoir of 1992 is now quoted in several stories. Each excerpt is marked “the family says” and has what the records show set beside it.</li>'
+           '<li>New records on Michael Koury, Theresa’s husband, and on the 1915 census at 202 Baltic Street, and more photographs from Jackie’s collection.</li></ul></div>' % (UPDATED, NDOCS))
     how = pre
     # insert start/new after the note and rename howto heading id
     note_end = how.find('</aside>') + len('</aside>')
