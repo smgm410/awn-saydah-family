@@ -459,3 +459,14 @@ main>aside.docs{box-sizing:border-box;max-width:42rem}
 :root[data-theme="dark"] #docs-page .disagree h3,:root[data-theme="dark"] .disagree h3{color:#e3b968}
 :root[data-theme="dark"] #docs-page .disagree .di,:root[data-theme="dark"] .disagree .di{border-top-color:#4a3a1c}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #docs-page .disagree,:root:not([data-theme="light"]) .disagree{background:#2e2415;border-color:#6b5320;border-left-color:#c98a1b;color:var(--ink)}:root:not([data-theme="light"]) #docs-page .disagree h3,:root:not([data-theme="light"]) .disagree h3{color:#e3b968}:root:not([data-theme="light"]) #docs-page .disagree .di,:root:not([data-theme="light"]) .disagree .di{border-top-color:#4a3a1c}}
+.lay .fv-group{margin:1.5rem 0 1rem}
+.lay .fv-h{font:700 13px var(--ui);text-transform:uppercase;letter-spacing:.07em;color:var(--brass);margin:0 0 .3rem}
+.lay .fv-note{font:14px/1.45 var(--ui);color:var(--soft);margin:0 0 .8rem}
+.lay .fv-pair{margin:0 0 1.1rem}
+.lay blockquote.fv{margin:0;padding:.6rem 1rem .7rem;background:var(--c-fam-bg);border-left:4px solid var(--brass);border-radius:0 6px 6px 0;color:var(--ink)}
+.lay blockquote.fv p{margin:.2rem 0 .35rem;font-style:italic;line-height:1.5}
+.lay blockquote.fv cite{display:block;font:13px/1.4 var(--ui);font-style:normal;color:var(--soft)}
+.lay .fv-lbl{display:block;font:600 11px var(--ui);text-transform:uppercase;letter-spacing:.09em;color:var(--soft)}
+.lay .fv-rec{margin:.5rem 0 0 1.2rem;padding:.55rem .9rem .65rem;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+.lay .fv-rec p{margin:.25rem 0 0;font-size:.96rem;line-height:1.5}
+@media(max-width:640px){.lay .fv-rec{margin-left:.4rem}}
